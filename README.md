@@ -1,5 +1,5 @@
-[![forthebadge](https://forthebadge.com/images/badges/0-percent-optimized.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/powered-by-electricity.svg)](https://forthebadge.com)
+[![](https://img.shields.io/badge/coffee%20drunk-694%20L-6F4E37)](https://github.com/sebmestrallet/absurd-badges)
+[![](https://img.shields.io/badge/coverage-;%20DROP%20TABLE%20users-08C)](https://github.com/sebmestrallet/absurd-badges)
 
 ---
 
